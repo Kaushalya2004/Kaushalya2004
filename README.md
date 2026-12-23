@@ -8,7 +8,8 @@ Designing intuitive user flows, interactive interfaces, and visual/hardware prot
 ### ✨ Featured Projects
 - **Mind Blaster** — A 10×10 grid-based bomb-avoidance game built in **Processing** with timer, lives, scoring, and audio effects.  
   🔗 [View Repository](https://github.com/Kaushalya2004/Mind_Blaster)
-- **Brewly** — Mobile coffee shop ordering UI/UX concept & design system (Welcome, Sign In, Menu, and multi-screen flows).
+- **Brewly** — Mobile coffee shop ordering UI/UX concept & design system (Welcome, Sign In, Menu, and multi-screen flows).  
+  🔗 [View Case Study](https://github.com/Kaushalya2004/Brewly)
 - **Baymax** — Safety & well-being concept focused on fire detection and emotional support.
 
 ---
