@@ -24,4 +24,4 @@ Designing intuitive user flows, interactive interfaces, and visual/hardware prot
 ### 📫 Connect
 - **GitHub:** [github.com/Kaushalya2004](https://github.com/Kaushalya2004)
 - **LinkedIn:** [linkedin.com/in/kaushalya2004](https://www.linkedin.com/in/kaushalya2004)
-- **Portfolio:** *Coming soon — adding link once live*
+- **Live Portfolio:** [kaushalya2004.github.io](https://kaushalya2004.github.io)
